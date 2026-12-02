@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="232" viewBox="0 0 920 232" role="img" aria-labelledby="t d">
+<title id="t">Currently building: SanX Academy LMS</title><desc id="d">A learning management system for SanX Academy, built with the SanX team. In progress.</desc>
+<style>
+.up{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.3}}
+.fill{transform-box:fill-box;transform-origin:left;animation:fill 4s cubic-bezier(.6,0,.2,1) infinite}@keyframes fill{0%{transform:scaleX(0)}70%,100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.up{opacity:1}}
+</style>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".32"/><stop offset=".4" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<radialGradient id="lamp" cx="0.12" cy="0" r="0.9"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".75" y=".75" width="918.5" height="230.5" rx="20" fill="#0c0c0d"/>
+<rect x=".75" y=".75" width="918.5" height="230.5" rx="20" fill="url(#lamp)"/>
+<rect x=".75" y=".75" width="918.5" height="230.5" rx="20" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+
+<circle class="pulse" cx="45" cy="46" r="4" fill="#4ade80"/><text x="58" y="50" text-anchor="start" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">CURRENTLY BUILDING</text><text x="880" y="50" text-anchor="end" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">IN PROGRESS · 2026</text>
+<path d="M40 70H880" stroke="#222226"/>
+<text class="up d1" x="38" y="132" fill="#f4f4f5" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="46" letter-spacing="-.5">SanX Academy <tspan font-style="italic" fill="#8f8f98">LMS</tspan></text>
+<text class="up d2" x="40" y="172" fill="#a1a1aa" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">A learning management system for SanX Academy,</text>
+<text class="up d2" x="40" y="196" fill="#a1a1aa" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16">built with the SanX team.</text>
+<rect x="580.5" y="88.5" width="299" height="112" rx="14" fill="#0f0f11" stroke="#222226"/>
+<g class="up d2" transform="translate(600 104)">
+<rect width="16" height="16" rx="5" fill="#f4f4f5" stroke="#2a2a2f"/>
+<rect x="28" y="5" width="180" height="6" rx="3" fill="#1f1f23"/>
+<rect class="fill" x="28" y="5" width="180" height="6" rx="3" fill="#f4f4f5"/>
+</g>
+<g class="up d3" transform="translate(600 134)">
+<rect width="16" height="16" rx="5" fill="#1f1f23" stroke="#2a2a2f"/>
+<rect x="28" y="5" width="140" height="6" rx="3" fill="#1f1f23"/>
+
+</g>
+<g class="up d4" transform="translate(600 164)">
+<rect width="16" height="16" rx="5" fill="#1f1f23" stroke="#2a2a2f"/>
+<rect x="28" y="5" width="200" height="6" rx="3" fill="#1f1f23"/>
+
+</g>
+</svg>

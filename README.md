@@ -1,68 +1,32 @@
-<div align="center">
-  <img src="./assets/terminal-intro.svg" width="920" alt="Terminal introduction for Bryan Jhade Bugauisan-Ebuan" />
-</div>
+<a href="https://bryanjhadeebuan.sanx.dev/"><img src="./assets/cards/hero.svg" width="100%" alt="Bryan Jhade B. Ebuan. AI-native full-stack developer from the Philippines. Frontend Developer and UI Designer at SanX, studying BS IT at MMDC, now building SanX Academy LMS." /></a>
 
-<br>
+<p align="center">
+  <a href="https://bryanjhadeebuan.sanx.dev/">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/bryan-jhade-bugauisan-ebuan-b7b709441">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://bryanjhadeebuan.sanx.dev/resume.pdf">Resume</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:bryanjhade.e@gmail.com">Email</a>
+</p>
 
-<div align="center">
-  <a href="https://bryan-jhade.vercel.app/">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:bryanjhade.e@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/codebyjhade?tab=repositories">Repositories</a>
-</div>
+<img src="./assets/cards/now.svg" width="100%" alt="Currently building: SanX Academy LMS, a learning management system for SanX Academy, built with the SanX team." />
 
-<br>
+<br><br>
 
-### `guest@github:~$ ls ./selected-work`
+<a href="https://omnave.sanx.dev/"><img src="./assets/cards/project-1.svg" width="100%" alt="01, Omnave. Shipped study app: turns your own notes into flashcards, quizzes and summaries, free and offline or with AI." /></a>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://omnave.vercel.app/"><img src="./assets/omnave.png" alt="Omnave AI study companion" /></a>
-      <h3>Omnave</h3>
-      <p>Turns course PDFs into study guides, spaced flashcards, quizzes, and document-aware AI conversations.</p>
-      <p><a href="https://omnave.vercel.app/"><strong>Explore live ↗</strong></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://kisap.vercel.app/"><img src="./assets/kisap.png" alt="kisap private web photo booth" /></a>
-      <h3>kisap.</h3>
-      <p>A private web photo booth that creates personalized photo strips and GIFs entirely on the user’s device.</p>
-      <p><a href="https://kisap.vercel.app/"><strong>Explore live ↗</strong></a></p>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://framori.vercel.app/"><img src="./assets/framori.png" alt="Framori batch photo framing tool" /></a>
-      <h3>Framori</h3>
-      <p>Matches photos with portrait or landscape event frames and exports the finished batch in one ZIP.</p>
-      <p><a href="https://framori.vercel.app/"><strong>Explore live ↗</strong></a></p>
-    </td>
-  </tr>
-</table>
+<a href="https://bryanjhadeebuan.sanx.dev/projects/osc-halalan-2026"><img src="./assets/cards/project-2.svg" width="100%" alt="02, OSC Halalan. Case study: the web voting system for my school council's election, used by 800+ students with no errors." /></a>
 
-<br>
+<a href="https://pondopath.sanx.dev/"><img src="./assets/cards/project-3.svg" width="100%" alt="03, PondoPath. Hackathon, built solo: a 30-day cash plan for small Philippine B2B teams." /></a>
 
-### `guest@github:~$ cat current-focus.txt`
+<a href="https://tapik.sanx.dev/"><img src="./assets/cards/project-4.svg" width="100%" alt="04, Tapik. Hackathon: a daily check-in for people who live alone. One tap a day; if you go quiet, it reminds you, then alerts a nearby contact, then family." /></a>
 
-```text
-NOW       Building useful AI-powered products and thoughtful web experiences
-STUDYING  BS Information Technology · AI-Powered Product Development
-CARE      Clear interfaces · privacy · accessibility · reliable systems
-STACK     TypeScript · React · Next.js · Python · FastAPI · Firebase · Supabase
-TOOLS     Git · GitHub · Figma
-```
+<p align="right"><a href="https://bryanjhadeebuan.sanx.dev/projects">All projects →</a></p>
 
-<br>
+<img src="./assets/cards/stack.svg" width="100%" alt="Stack. Languages: TypeScript, JavaScript, Python, SQL, C. Frontend: Next.js, React, Tailwind CSS. Backend and data: Node.js, FastAPI, Supabase, Firebase, SQLite. AI: Anthropic, OpenAI, Gemini, Groq. Tools: Git, Vercel, Claude Code, Cursor, VS Code, Linux." />
 
-### `guest@github:~$ ./activity.sh`
+<br><br>
 
-<div align="center">
-  <img src="./assets/contributions.svg" width="920" alt="Bryan Jhade's GitHub contribution activity" />
-</div>
+<img src="./assets/contributions.svg" width="100%" alt="GitHub contribution activity over the last 12 months" />
 
-<br>
+<br><br>
 
-### `guest@github:~$ contact --open`
-
-I’m open to junior frontend, full-stack, and AI-powered product roles—as well as focused collaborations where thoughtful design and useful software matter.
-
-**[Send an email](mailto:bryanjhade.e@gmail.com)** · **[Visit my portfolio](https://bryan-jhade.vercel.app/)**
-
-<sub>Designed and built by Bryan Jhade Bugauisan-Ebuan · Philippines</sub>
+<a href="mailto:bryanjhade.e@gmail.com"><img src="./assets/cards/contact.svg" width="100%" alt="Let's build something useful. Available for internships and taking on new projects. Email bryanjhade.e@gmail.com." /></a>

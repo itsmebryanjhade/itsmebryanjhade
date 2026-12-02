@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="318" viewBox="0 0 920 318" role="img" aria-labelledby="t d">
+<title id="t">Stack</title><desc id="d">LANGUAGES: TypeScript · JavaScript · Python · SQL · C. FRONTEND: Next.js · React · Tailwind CSS. BACKEND &amp; DATA: Node.js · FastAPI · Supabase · Firebase · SQLite. AI: Anthropic · OpenAI · Gemini · Groq. TOOLS: Git · Vercel · Claude Code · Cursor · VS Code · Linux</desc>
+<style>
+.up{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.3}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.up{opacity:1}}
+</style>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".32"/><stop offset=".4" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<radialGradient id="lamp" cx="0.12" cy="0" r="0.9"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".75" y=".75" width="918.5" height="316.5" rx="20" fill="#0c0c0d"/>
+<rect x=".75" y=".75" width="918.5" height="316.5" rx="20" fill="url(#lamp)"/>
+<rect x=".75" y=".75" width="918.5" height="316.5" rx="20" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+
+<text x="38" y="54" fill="#f4f4f5" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="26">Colophon</text><text x="880" y="52" text-anchor="end" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">TOOLS OF THE TRADE</text>
+<path d="M40 74H880" stroke="#222226"/>
+<g class="up d1"><text x="40" y="112" text-anchor="start" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">LANGUAGES</text><text x="240" y="113" transform="translate(0 0)" fill="#d4d4d8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5">TypeScript · JavaScript · Python · SQL · C</text></g>
+<path d="M40 130H880" stroke="#1a1a1d"/>
+<g class="up d2"><text x="40" y="156" text-anchor="start" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">FRONTEND</text><text x="240" y="113" transform="translate(0 44)" fill="#d4d4d8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5">Next.js · React · Tailwind CSS</text></g>
+<path d="M40 174H880" stroke="#1a1a1d"/>
+<g class="up d3"><text x="40" y="200" text-anchor="start" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">BACKEND &amp; DATA</text><text x="240" y="113" transform="translate(0 88)" fill="#d4d4d8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5">Node.js · FastAPI · Supabase · Firebase · SQLite</text></g>
+<path d="M40 218H880" stroke="#1a1a1d"/>
+<g class="up d4"><text x="40" y="244" text-anchor="start" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">AI</text><text x="240" y="113" transform="translate(0 132)" fill="#d4d4d8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5">Anthropic · OpenAI · Gemini · Groq</text></g>
+<path d="M40 262H880" stroke="#1a1a1d"/>
+<g class="up d5"><text x="40" y="288" text-anchor="start" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">TOOLS</text><text x="240" y="113" transform="translate(0 176)" fill="#d4d4d8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15.5">Git · Vercel · Claude Code · Cursor · VS Code · Linux</text></g>
+
+</svg>

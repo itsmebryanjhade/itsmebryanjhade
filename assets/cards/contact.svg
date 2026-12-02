@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="244" viewBox="0 0 920 244" role="img" aria-labelledby="t d">
+<title id="t">Contact</title><desc id="d">Available for internships and taking on new projects. Email bryanjhade.e@gmail.com.</desc>
+<style>
+.up{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}.d5{animation-delay:.7s}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.3}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.up{opacity:1}}
+</style>
+<defs>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".32"/><stop offset=".4" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+<radialGradient id="lamp" cx="0.12" cy="0" r="0.9"><stop offset="0" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x=".75" y=".75" width="918.5" height="242.5" rx="20" fill="#0c0c0d"/>
+<rect x=".75" y=".75" width="918.5" height="242.5" rx="20" fill="url(#lamp)"/>
+<rect x=".75" y=".75" width="918.5" height="242.5" rx="20" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+
+<text class="up d1" x="38" y="96" fill="#f4f4f5" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="44" letter-spacing="-.5">Let’s build something <tspan font-style="italic" fill="#8f8f98">useful.</tspan></text>
+<text class="up d2" x="40" y="138" fill="#a1a1aa" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="16.5">Available for internships and taking on new projects.</text>
+<path d="M40 176H880" stroke="#222226"/>
+<g class="up d3"><text x="40" y="210" text-anchor="start" fill="#f4f4f5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">BRYANJHADE.E@GMAIL.COM</text><text x="880" y="210" text-anchor="end" fill="#85858f" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2.2">BRYANJHADEEBUAN.SANX.DEV</text></g>
+</svg>
